@@ -1,0 +1,6 @@
+question,keyword
+What causes a model to memorise data?,overfitting
+How are model weights updated?,gradient descent
+What do Transformers use to relate words?,attention
+How does RAG ground its answers?,retrieval augmented
+What learning uses labelled examples?,supervised

@@ -1,0 +1,9 @@
+Machine learning lets computers learn patterns from data instead of following fixed rules. Supervised learning uses labelled examples, while unsupervised learning finds structure in unlabelled data.
+
+Overfitting happens when a model memorises the training data and performs poorly on new data. Regularisation, dropout and cross-validation help to reduce or detect it.
+
+Gradient descent is an optimisation method that updates model weights in the direction that lowers the loss. The learning rate controls the size of each step.
+
+Deep learning uses neural networks with many layers. Transformers use attention to weigh the relationships between words, and they power modern language models.
+
+Retrieval augmented generation first searches a document collection for relevant passages and then gives those passages to a language model, so that answers are grounded in real sources.
